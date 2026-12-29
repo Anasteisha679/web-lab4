@@ -1,4 +1,4 @@
-[![CI - Tests & Lint](https://github.com/vbutsyk2024-sketch/kn310-testing/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/vbutsyk2024-sketch/kn310-testing/actions/workflows/python-app.yml)
+[![CI - Tests & Lint](https://github.com/Anasteisha679/web-lab4/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/Anasteisha679/web-lab4/actions/workflows/python-app.yml)
  ## Тема: Інтеграційне тестування
 ## Мета роботи: Протестувати Flask-застосунок (`app.py`) у сценарії взаємодії HTTP-маршрутів, SQLite та експорту завдань у JSON-файл з використанням тимчасових ресурсів (`tmp_path`) без моків бази чи файлової системи.
 
